@@ -1,0 +1,37 @@
+.layout {
+  padding: 16px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.nav {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.nav a {
+  text-decoration: none;
+}
+
+.main {
+  margin-top: 8px;
+}
+
+.nav a.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.nav a {
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.nav a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
